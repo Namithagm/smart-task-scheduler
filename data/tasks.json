@@ -1,0 +1,34 @@
+[
+  {
+    "id": "TASK-1729845600000-123",
+    "title": "Prepare Project Presentation",
+    "description": "Create slides and practice demo for client meeting",
+    "priority": "HIGH",
+    "deadline": "2025-10-26T14:00:00",
+    "completed": false
+  },
+  {
+    "id": "TASK-1729845600000-456",
+    "title": "Review Code Pull Requests",
+    "description": "Review and merge pending PRs from team members",
+    "priority": "MEDIUM",
+    "deadline": "2025-10-25T18:00:00",
+    "completed": false
+  },
+  {
+    "id": "TASK-1729845600000-789",
+    "title": "Update Documentation",
+    "description": "Update API documentation with new endpoints",
+    "priority": "LOW",
+    "deadline": "2025-10-28T10:00:00",
+    "completed": false
+  },
+  {
+    "id": "TASK-1761375905108-781",
+    "title": "Project building",
+    "description": "For internship",
+    "priority": "URGENT",
+    "deadline": "2025-10-25T12:00:00",
+    "completed": true
+  }
+]
